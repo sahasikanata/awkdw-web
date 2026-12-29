@@ -1,10 +1,25 @@
-# Web A.W.K.D.W.co
+# A.W.K.D.W.co
 
-1. Buat project di supabase.com, lalu jalankan `supabase.sql` di SQL Editor.
-2. Authentication > Users > Add user (buat akun admin), lalu jalankan perintah `insert` di bagian akhir SQL.
-3. Matikan pendaftaran user baru di pengaturan Authentication.
-4. Salin `.env.example` menjadi `.env`, isi Project URL dan anon key. Jangan pernah memakai service_role key.
-5. `npm install` lalu `npm run dev`.
-6. Online: `npm run build`, lalu unggah isi folder `dist` ke hosting (GitHub Pages, Netlify, atau Vercel).
+Website katalog untuk brand pakaian A.W.K.D.W.co.
 
-Tanpa `.env`, web menampilkan satu produk contoh.
+## Fitur
+- Katalog dan detail produk dengan beberapa foto
+- Panduan ukuran dan tentang kami
+- Dashboard admin untuk tambah, ubah, dan hapus produk
+- Tampilan menyesuaikan HP dan komputer
+
+## Teknologi
+React, TypeScript, Vite, dan Supabase.
+
+## Menjalankan di komputer
+1. `npm install`
+2. Salin `.env.example` menjadi `.env`, lalu isi URL dan publishable key Supabase.
+3. `npm run dev`
+
+## Menyiapkan database
+1. Jalankan `supabase.sql` di SQL Editor Supabase.
+2. Buat user di Authentication, lalu daftarkan sebagai admin (perintahnya ada di akhir file SQL).
+3. Matikan pendaftaran user baru.
+
+## Kontak
+Instagram: [@awkdw.co](https://www.instagram.com/awkdw.co)
